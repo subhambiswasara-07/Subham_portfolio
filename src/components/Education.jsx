@@ -2,7 +2,7 @@
 import React, { useEffect, useRef } from "react";
 import "./education.css";
 import education from "../assets/about.png";
-import pdf from "../assets/resume.pdf";
+import pdf from "../assets/Subham_full_stack.pdf";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
